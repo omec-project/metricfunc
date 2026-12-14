@@ -38,7 +38,7 @@ type RogueIPs struct {
 }
 type UserAppService struct {
 	UserAppServiceUrl string   `yaml:"userAppServiceUrl,omitempty" json:"userAppServiceUrl,omitempty"`
-	RogueIPs          RogueIPs `yaml:"rogueips,omitempty" json:"rogueips,omitempty"`
+	RogueIPs          RogueIPs `yaml:"rogueips,omitempty" json:"rogueips,omitzero"`
 	PollInterval      int      `yaml:"pollInterval,omitempty" json:"pollInterval,omitempty"`
 }
 
