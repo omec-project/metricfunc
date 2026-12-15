@@ -72,18 +72,14 @@ func main() {
 	reader.StartKafkaReader(cfg.Configuration)
 
 	// Start API Server
-	servers.Add(1)
-	go func() {
-		defer servers.Done()
+	servers.Go(func() {
 		apiserver.StartApiServer(ctx, &cfg.Configuration.ApiServer)
-	}()
+	})
 
 	// Start Prometheus client
-	servers.Add(1)
-	go func() {
-		defer servers.Done()
+	servers.Go(func() {
 		promclient.StartPrometheusClient(ctx, &cfg.Configuration.PrometheusServer)
-	}()
+	})
 
 	if cfg.Configuration.ControllerFlag {
 		// controller
