@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/gin-gonic/gin v1.12.0
-	github.com/omec-project/openapi/v2 v2.8.0
+	github.com/omec-project/openapi/v2 v2.8.1
 	github.com/omec-project/util v1.10.6
 	github.com/prometheus/client_golang v1.25.0
 	github.com/segmentio/kafka-go v0.4.51
